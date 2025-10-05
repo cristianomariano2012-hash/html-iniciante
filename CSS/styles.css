@@ -1,0 +1,184 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Sessão banner */
+
+body {
+
+        background: linear-gradient(to bottom, #000114, #31A8DD, #000000);
+
+}
+header {
+    object-fit: cover;
+     background-image: url(../assets/images/banner.png);
+     border: 1px solid blue;
+  
+}
+    
+
+.logo img {
+    width: 300px;
+    height: 268px;
+
+}
+
+.banner-content {
+    width: 600px;
+    text-align: center;
+    margin: auto;
+    padding: 16px;
+    
+    
+}
+
+.banner-content p {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: raleway;
+    color: aliceblue;
+    
+}
+
+h1 {
+    font-family: raleway;
+    font-weight: 900;
+    font-size: 900;
+    font-size: 40px;
+    background: linear-gradient(to bottom, #000114, #31A8DD, #000000);
+    color: aliceblue;
+
+}
+
+button {
+    font-size: 20px;
+    font-family: raleway;
+    font-weight: 900;
+    padding: 16px;
+    color: #d2ebd4;
+    border: 2px solid #31A8DD;
+    background-color: transparent;
+    cursor: pointer;
+
+}
+
+
+/* Sessão MAIN - course-content -   O QUE VOU APRENDER*/
+
+#course-content {
+    width: 792px;
+    height: 325px; 
+    margin: auto ; 
+    text-align: center; 
+    padding: 25px;
+   
+}
+
+h2 {
+    font-family: raleway;
+    font-weight: 700px;
+    font-style: bold;
+    font-size: 32px;
+    color: #33A8DB;
+}
+
+#course-content p {
+    font-family: raleway;
+    font-weight: 400px;
+    font-style: normal;
+    font-size: 16px;
+    color: #FFFFFF;
+
+}
+
+.modules-list {
+   
+    margin-left: 100px;
+ 
+}
+
+span {
+    font-family: raleway;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: #33A8DB ;
+
+}
+
+
+.module {
+    border: 2px solid #33A8DB;
+    margin: 18px;
+    border-radius: 57px;
+    width: 535px;
+    background-color: #424141 ;
+    padding: 18px;
+    color: #FFFFFF;
+    font-family: raleway;
+}
+
+
+/* Sessão transform-world */
+
+#transform-world {
+   /* width: 1440px; */
+   height: 500px;
+   width: 100%;
+   background-image: url(../assets/images/woman-code.png);
+   background-size: 100% 500px;
+   border: 2px solid blue;
+   margin: 25px 0 25px 0;
+    
+   
+    
+
+}
+
+#transform-world  p {
+    height: 141px;
+    width: 300px;
+    font-family: Raleway;
+    font-size: 40px;
+    font-weight: 900;
+    color: #FFFFFF;
+    text-shadow: 3px 2px #33A8DB;
+    padding: 120px 90px;
+   
+}
+
+/* professional-challenges*/
+
+#professional-challenges {
+    text-align: center;
+}
+
+#professional-challenges p {
+    font-family: Raleway;
+    font-style: bold;
+    color: #FFFFFF;
+    margin-left: 250px;
+    margin-right: 250px;
+    line-height: 1.5;
+
+}
+
+/* footer */
+
+footer {
+    text-align: center;
+    margin: 30px;
+    color: #FFFFFF;
+    font-family: Raleway;
+    font-size: 16px;
+
+}
+
+footer a {
+    text-decoration: none;
+    font-family: Raleway;
+    font-size: 16px;
+    font-weight: 700;
+    color: #31A8DD;
+
+
+}
